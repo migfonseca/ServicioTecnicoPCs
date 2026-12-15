@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" prefWidth="400" xmlns="http://javafx.com" xmlns:fx="http://javafx.com"
+      fx:controller="com.serviciotecnicopcs.controlador.ControladorFormulario">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label fx:id="lblTitulo" text="Registrar Servicio Técnico" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Tipo de Equipo:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <ComboBox fx:id="cmbTipo" prefWidth="220" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Marca:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMarca" promptText="Ej: Lenovo, HP, Asus" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Almacenamiento (GB):" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtAlmacenamiento" promptText="Ej: 512" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Meses de uso:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtMesesUso" promptText="Ej: 18" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+    </GridPane>
+
+
+    <VBox fx:id="boxNotebook" spacing="8" style="-fx-border-color: #cccccc; -fx-padding: 10;">
+        <Label text="Datos de Notebook" style="-fx-font-weight: bold;"/>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Modelo:"/>
+            <TextField fx:id="txtModelo" promptText="Ej: ThinkPad T14" HBox.hgrow="ALWAYS"/>
+        </HBox>
+        <CheckBox fx:id="chkGarantia" text="Garantía de fábrica vigente"/>
+    </VBox>
+
+
+    <VBox fx:id="boxOrdenador" spacing="8" style="-fx-border-color: #cccccc; -fx-padding: 10;">
+        <Label text="Datos de Ordenador" style="-fx-font-weight: bold;"/>
+        <CheckBox fx:id="chkTarjetaGrafica" text="Tiene tarjeta gráfica dedicada (+ $15.000)"/>
+    </VBox>
+
+    <Label fx:id="lblCostoEstimado" text="Costo del servicio: $30.000"
+           style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1565c0;"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelarClick"/>
+        <Button text="Guardar" onAction="#onGuardarClick" style="-fx-background-color: #1565c0; -fx-text-fill: white;"/>
+    </HBox>
+</VBox>

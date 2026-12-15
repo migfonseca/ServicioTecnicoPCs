@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="12" xmlns="http://javafx.com" xmlns:fx="http://javafx.com"
+      fx:controller="com.serviciotecnicopcs.controlador.ControladorPrincipal">
+    <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+
+    <Label text="Gestión de Servicios Técnicos de PCs" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Buscar:"/>
+        <TextField fx:id="txtBuscar" promptText="Filtrar por marca, tipo o detalle..." HBox.hgrow="ALWAYS"/>
+        <Button text="Nuevo Servicio" onAction="#onNuevoClick" style="-fx-background-color: #2e7d32; -fx-text-fill: white;"/>
+        <Button text="Editar" onAction="#onEditarClick"/>
+        <Button text="Eliminar" onAction="#onEliminarClick" style="-fx-background-color: #c62828; -fx-text-fill: white;"/>
+    </HBox>
+
+    <TableView fx:id="tablaEquipos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colTipo" text="Tipo" prefWidth="100"/>
+            <TableColumn fx:id="colMarca" text="Marca" prefWidth="120"/>
+            <TableColumn fx:id="colAlmacenamiento" text="Almacenamiento (GB)" prefWidth="140"/>
+            <TableColumn fx:id="colMeses" text="Meses Uso" prefWidth="90"/>
+            <TableColumn fx:id="colDetalle" text="Detalles Específicos" prefWidth="240"/>
+            <TableColumn fx:id="colCosto" text="Costo ($)" prefWidth="100"/>
+        </columns>
+    </TableView>
+</VBox>
