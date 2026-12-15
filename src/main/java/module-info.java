@@ -1,10 +1,12 @@
-module com.serviciotecnico {
+module com.serviciotecnicopcs {
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;
 
-    opens com.serviciotecnico to javafx.fxml;
-    opens com.serviciotecnico.controlador to javafx.fxml;
-    opens com.serviciotecnico.modelo to javafx.base;
-    exports com.serviciotecnico;
+    opens com.serviciotecnicopcs to javafx.fxml, javafx.base;
+    opens com.serviciotecnicopcs.controlador to javafx.fxml;
+    opens com.serviciotecnicopcs.modelo to javafx.base, javafx.fxml;
+
+    exports com.serviciotecnicopcs;
+    exports com.serviciotecnicopcs.modelo;
 }
