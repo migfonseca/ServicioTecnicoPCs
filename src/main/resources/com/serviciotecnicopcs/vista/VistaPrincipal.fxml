@@ -3,7 +3,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<VBox spacing="12" xmlns="http://javafx.com" xmlns:fx="http://javafx.com"
+<VBox spacing="12" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
       fx:controller="com.serviciotecnicopcs.controlador.ControladorPrincipal">
     <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
 
